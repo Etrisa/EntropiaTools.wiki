@@ -39,3 +39,5 @@ As shown with the above example values.
 
 ## ToDo
 Possibly implement splitting of large quantities of stacks, as of know this can be achived by manually splitting the stack into the rough desired value.
+
+Make this in something else so that it can be published on a regular website.
