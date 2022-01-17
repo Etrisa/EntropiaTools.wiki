@@ -9,6 +9,7 @@ Because figuring out what stacksize at what price to get a desired markup% in fu
 ## How to use:
 1: Input the total number of items you want to sell.
   Example using Animal Hide
+
 > 2095
 2: Input total TT value of those items.
 > 20.95
