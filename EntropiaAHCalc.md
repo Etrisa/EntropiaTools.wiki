@@ -1,4 +1,3 @@
-# EntropiaAHCalc
 Download: https://github.com/Etrisa/EntropiaTools/archive/refs/heads/master.zip
 
 ## Why?
