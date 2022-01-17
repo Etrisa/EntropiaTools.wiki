@@ -1,6 +1,6 @@
 Welcome to the EntropiaTools wiki!
 
-### EntropiaAHCalc
+# EntropiaAHCalc
 Download: https://github.com/Etrisa/EntropiaTools/archive/refs/heads/master.zip
 
 ## Why?
