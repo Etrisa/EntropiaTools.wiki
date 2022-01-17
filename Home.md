@@ -35,3 +35,6 @@ As shown with the above example values.
       2045         22 107,58 %      0,98     
       1945         21 107,97 %      0,98     
       2047         22 107,47 %      0,96
+
+## ToDo
+Possibly implement splitting of large quantities of stacks, as of know this can be achived by manually splitting the stack into the rough desired value.
