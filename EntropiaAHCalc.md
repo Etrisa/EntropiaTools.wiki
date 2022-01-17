@@ -2,6 +2,7 @@ Download: https://github.com/Etrisa/EntropiaTools/archive/refs/heads/master.zip
 
 ## Why?
 Because figuring out what stacksize at what price to get a desired markup% in duckling annoying.
+
 (Yes, duckling. That's intentional)
 
 ## How to use:
