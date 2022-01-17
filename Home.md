@@ -21,6 +21,7 @@ Because figuring out what stacksize at what price to get a desired markup% in fu
 > 108
 
 ## The result
+`
   nItems SellAmount Markup   PEDProfit
 ------ ---------- ------   ---------
   2038         22 107,95 %      1,04
@@ -33,3 +34,4 @@ Because figuring out what stacksize at what price to get a desired markup% in fu
   2045         22 107,58 %      0,98     
   1945         21 107,97 %      0,98     
   2047         22 107,47 %      0,96  
+`
