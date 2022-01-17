@@ -1,7 +1,8 @@
 Download: https://github.com/Etrisa/EntropiaTools/archive/refs/heads/master.zip
 
 ## Why?
-Because figuring out what stacksize at what price to get a desired markup% in duckling annoying. (yes, duckling. That's intentional)
+Because figuring out what stacksize at what price to get a desired markup% in duckling annoying.
+(Yes, duckling. That's intentional)
 
 ## How to use:
 1: Input the total number of items you want to sell.
