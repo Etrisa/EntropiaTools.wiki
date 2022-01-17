@@ -6,6 +6,7 @@ Because figuring out what stacksize at what price to get a desired markup% in du
 (Yes, duckling. That's intentional)
 
 ## How to use:
+_Unpack, right click file and run with PowerShell_
 1: Input the total number of items you want to sell.
   Example using Animal Hide
 > 2095
